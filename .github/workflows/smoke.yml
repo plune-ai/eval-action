@@ -25,7 +25,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0 # the baseline run fetches and worktrees the base ref
 
@@ -42,7 +42,7 @@ jobs:
     name: Script tests (node --test, no dependencies)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: actions/setup-node@v6
         with:
           node-version: '20'
@@ -57,7 +57,7 @@ jobs:
     name: MCP action, stdio server, lint + check --smoke + diff, green and measured
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: actions/setup-node@v6
         with:
           node-version: '20'
@@ -103,7 +103,7 @@ jobs:
       # Not a secret: a fixed value the fixture expects, so the job can search the reports for it.
       SMOKE_TOKEN: plune-smoke-header-value-7f3a
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: actions/setup-node@v6
         with:
           node-version: '20'
@@ -163,7 +163,7 @@ jobs:
     name: MCP action, a server command that does not exist is red with exit 2
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - id: nostart
         continue-on-error: true
@@ -188,7 +188,7 @@ jobs:
     name: MCP action, a server that breaks the specification is red (advisory with fail-on never)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - id: broken
         continue-on-error: true
@@ -223,7 +223,7 @@ jobs:
     name: MCP action, a server without tools is red and not measured (warning with fail-on never)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - id: empty
         continue-on-error: true
