@@ -79,7 +79,7 @@ outputs:
 runs:
   using: 'composite'
   steps:
-    - uses: actions/setup-node@v6
+    - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.5.0
       with:
         node-version: '20'
 
@@ -180,7 +180,7 @@ runs:
     # Sticky comment via the official toolkit only (GA04). The upsert helper is a tested .mjs in
     # this action; on a fork PR (read-only token) it skips quietly instead of failing.
     - if: ${{ inputs.comment == 'true' }}
-      uses: actions/github-script@v9
+      uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
       env:
         ACTION_PATH: ${{ github.action_path }}
       with:

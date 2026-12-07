@@ -1,0 +1,10 @@
+# Dependabot: keeps the GitHub Actions pins (commit SHAs with a version comment) current,
+# including the ones in action.yml that run inside the callers' workflows.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    commit-message:
+      prefix: ci
