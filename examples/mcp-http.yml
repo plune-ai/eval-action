@@ -30,7 +30,7 @@ jobs:
 
       - uses: actions/setup-node@v6
         with:
-          node-version: '20'
+          node-version: '22'
       - run: npm ci && npm run build
 
       - name: Start the server
@@ -58,7 +58,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v6
         with:
-          node-version: '20'
+          node-version: '22'
       - run: npm ci && npm run build
       - name: Start the server without auth
         run: node dist/http-server.js > "$RUNNER_TEMP/server.log" 2>&1 &
