@@ -96,7 +96,7 @@ runs:
   steps:
     - uses: actions/setup-node@v6
       with:
-        node-version: '20'
+        node-version: '22'
 
     # Every input goes in as env, never into the script text (no expression injection). Each
     # command is started once and writes every report form in that one run. The step itself fails
